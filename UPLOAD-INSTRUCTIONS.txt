@@ -1,0 +1,14 @@
+SCLC97.COM - COMING SOON PAGE WITH THE PREVIEW SITE BEHIND A LOGIN
+
+1. Extract this zip (right-click > Extract All).
+2. On github.com, open the sclc97-website repository > "Add file" > "Upload files".
+3. Drag in EVERYTHING inside the extracted sclc97-website folder:
+   the 7 .html pages, robots.txt and the img folder. Commit changes.
+4. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+What the public sees: the Coming Soon page only.
+Partners click "Partner login" and sign in to see the full site.
+Every page is encrypted; the username and password are not stored in these files.
+Search engines are asked not to list the site (robots.txt and noindex).
+
+To change the password or update the site, ask Claude for a new build.
